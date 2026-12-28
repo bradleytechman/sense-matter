@@ -4,16 +4,15 @@
   "singular": true,
   "schema": {
     "type": "object",
+    "required": ["username", "password"],
     "properties": {
       "username": {
         "title": "Sense Email",
-        "type": "string",
-        "required": true
+        "type": "string"
       },
       "password": {
         "title": "Sense Password",
         "type": "string",
-        "required": true,
         "format": "password"
       },
       "monitorId": {
